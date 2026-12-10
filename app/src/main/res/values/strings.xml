@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">Destilería</string>
+    <string name="app_tagline">IES Arroyo Harnina</string>
+    <string name="app_subtitle">IES Arroyo Harnina · Proyecto Sostenible</string>
+
+    <string name="splash_kicker">PROYECTO SOSTENIBLE</string>
+    <string name="splash_tagline">Vino sostenible · Monitorización LoRaWAN</string>
+    <string name="splash_enter">Comenzar</string>
+    <string name="splash_footer">IES Arroyo Harnina · 2º DAM</string>
+
+    <string name="nav_sensors">Sensores</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_settings">Ajustes API</string>
+
+    <string name="barrel_title">Parámetros del Vino (Barrica #1)</string>
+    <string name="sensor_source">Sensor: LoRaWAN (Home Assistant)</string>
+    <string name="sensor_connected">Conectado</string>
+    <string name="sensor_connecting">Conectando…</string>
+    <string name="sensor_offline">Sin conexión</string>
+    <string name="last_reading_never">Última lectura: —</string>
+    <string name="last_reading">Última lectura: %1$s</string>
+    <string name="last_reading_cached">Última lectura: %1$s · en caché</string>
+    <string name="connection_connected">• Conectado</string>
+    <string name="connection_demo">• Modo demo (sin conexión)</string>
+    <string name="last_reading_demo">Última lectura: datos de ejemplo</string>
+    <string name="connection_partial">• Datos parciales</string>
+    <string name="connection_cached">• Datos en caché</string>
+    <string name="humidity_short">Humedad %1$s</string>
+    <string name="humidity_label">Humedad de la bodega</string>
+
+    <string name="param_temperature">Temperatura</string>
+    <string name="param_ph">pH (Acidez)</string>
+    <string name="param_density">Densidad</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_ph"></string>
+    <string name="unit_density">g/L</string>
+    <string name="range_temperature">Rango ideal: 14.0 – 17.0 °C</string>
+    <string name="range_ph">Rango ideal: 3.30 – 3.60</string>
+    <string name="range_density">Rango ideal: 990 – 996 g/L</string>
+    <string name="estimated_badge">estimada</string>
+
+    <string name="status_ok">Dentro de rango</string>
+    <string name="status_warning">Fuera de rango</string>
+    <string name="status_alert">Alerta</string>
+    <string name="status_unknown">Sin datos</string>
+
+    <string name="sustainable_title">Actuación Sostenible</string>
+    <string name="sustainable_recommendation">Recomendación Sostenible:</string>
+    <string name="refresh_api">Actualizar datos (API)</string>
+    <string name="refreshing">Actualizando…</string>
+    <string name="api_footer">Fuente: Home Assistant · %1$s</string>
+    <string name="read_error_detail">No se pudieron leer los sensores: %1$s</string>
+    <string name="read_partial_detail">Algunos sensores no devolvieron datos: %1$s</string>
+    <string name="refresh_ok">Datos actualizados correctamente.</string>
+
+    <string name="history_title">Historial</string>
+    <string name="history_subtitle">Evolución de los últimos registros</string>
+    <string name="history_trend_title">Tendencias</string>
+    <string name="history_records_title">Registros</string>
+    <string name="history_empty_title">Todavía no hay lecturas</string>
+    <string name="history_empty_text">Actualiza los datos en la pestaña Sensores para empezar a guardar el historial.</string>
+    <string name="history_clear">Borrar historial</string>
+    <string name="history_cleared">Historial borrado.</string>
+    <string name="history_clear_confirm_title">¿Borrar el historial?</string>
+    <string name="history_clear_confirm_text">Se eliminarán todos los registros guardados en este dispositivo. Esta acción no se puede deshacer.</string>
+    <string name="history_cancel">Cancelar</string>
+    <string name="history_delete">Borrar</string>
+    <string name="history_needs_two">Necesitas al menos 2 lecturas para dibujar la tendencia.</string>
+    <string name="history_records_count">%1$d registros guardados</string>
+    <string name="trend_temperature">Temperatura (°C)</string>
+    <string name="trend_ph">pH</string>
+    <string name="trend_density">Densidad (g/L)</string>
+
+    <string name="settings_title">Ajustes API</string>
+    <string name="settings_subtitle">Conexión con Home Assistant</string>
+    <string name="settings_server_section">Servidor</string>
+    <string name="settings_url">URL base</string>
+    <string name="settings_token">Token de acceso</string>
+    <string name="settings_entities_section">Entidades de los sensores</string>
+    <string name="settings_entity_temp">Temperatura</string>
+    <string name="settings_entity_ph">pH</string>
+    <string name="settings_entity_density">Densidad (opcional)</string>
+    <string name="settings_entity_humidity">Humedad (opcional)</string>
+    <string name="settings_entity_density_hint">Vacío = se estima con la temperatura</string>
+    <string name="settings_test">Probar conexión</string>
+    <string name="settings_save">Guardar cambios</string>
+    <string name="settings_reset">Restaurar por defecto</string>
+    <string name="settings_reset_confirm">Se restaurarán la URL, el token y las entidades del proyecto. También se borrará el historial local.</string>
+    <string name="settings_reset_ok">Restaurar</string>
+    <string name="settings_saved">Ajustes guardados.</string>
+    <string name="settings_reset_done">Ajustes restaurados.</string>
+    <string name="settings_testing">Conectando con el servidor…</string>
+    <string name="settings_test_ok">Conexión correcta. La API de Home Assistant responde.</string>
+    <string name="settings_test_error">No se pudo conectar: %1$s</string>
+    <string name="settings_invalid_url">Escribe una URL válida (http:// o https://).</string>
+    <string name="settings_invalid_token">El token no puede estar vacío.</string>
+
+    <string name="error_unavailable">Sensor no disponible</string>
+</resources>

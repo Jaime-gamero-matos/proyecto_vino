@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="wine_950">#3B1019</color>
+    <color name="wine_900">#4A1420</color>
+    <color name="wine_800">#5A1A26</color>
+    <color name="wine_700">#6E2333</color>
+    <color name="wine_600">#7D2C3B</color>
+    <color name="wine_500">#8E3A47</color>
+    <color name="wine_300">#C08A93</color>
+    <color name="wine_100">#F0DFE3</color>
+    <color name="wine_050">#F8EEF0</color>
+
+    <color name="cream">#F8F4ED</color>
+    <color name="cream_dark">#EFE8DC</color>
+    <color name="cream_light">#FCFAF5</color>
+    <color name="sand">#E7DECF</color>
+
+    <color name="ink">#2C2325</color>
+    <color name="ink_soft">#6D6466</color>
+    <color name="ink_faint">#978D8F</color>
+    <color name="ok_green">#2F6B3A</color>
+    <color name="ok_green_bg">#E5F1E2</color>
+    <color name="ok_green_border">#BBD6B2</color>
+    <color name="ok_green_dot">#3E9A57</color>
+
+    <color name="warn_amber">#8A5A00</color>
+    <color name="warn_amber_bg">#FDF1D6</color>
+    <color name="warn_amber_border">#EDD7A4</color>
+    <color name="warn_amber_dot">#D79A21</color>
+
+    <color name="alert_red">#9C2F2A</color>
+    <color name="alert_red_bg">#FBE6E3</color>
+    <color name="alert_red_border">#EFC2BC</color>
+    <color name="alert_red_dot">#C5433B</color>
+
+    <color name="unknown_gray">#6D6466</color>
+    <color name="unknown_gray_bg">#EFEBE4</color>
+    <color name="unknown_gray_border">#DED7CC</color>
+    <color name="chip_rose_bg">#F1E1DE</color>
+    <color name="chip_rose_text">#6C2A33</color>
+
+    <color name="chart_density">#B07A2A</color>
+    <color name="nav_selected">#6E2333</color>
+    <color name="nav_unselected">#958A8C</color>
+    <color name="nav_indicator">#F3E2E5</color>
+    <color name="splash_start">#320C14</color>
+    <color name="splash_mid">#5C1A27</color>
+    <color name="splash_end">#7E2F3C</color>
+    <color name="splash_cream">#F6E9DA</color>
+</resources>
